@@ -14,7 +14,10 @@ if (isset($_GET['pseudo'])) {
     $message = 'Aucun pseudo demandé pour le moment.';
 }
 
-$titrePage = 'Fiche joueur';
+$titrePage = "Fiche joueur";
+$pageActuelle = "Fiche joueur";
+include 'entete.php';
+
 include 'entete.php';
 ?>
   <h1>Fiche du joueur</h1>

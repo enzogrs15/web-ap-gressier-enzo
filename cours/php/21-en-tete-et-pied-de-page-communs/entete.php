@@ -6,3 +6,6 @@
   <title><?php echo $titrePage; ?></title>
 </head>
 <body>
+<?php if (isset($pageActuelle)) : ?>
+    <p>Page actuelle : <?php echo htmlspecialchars($pageActuelle); ?></p>
+<?php endif; ?>

@@ -14,7 +14,10 @@ if (isset($_POST['pseudo']) && !empty($_POST['pseudo'])) {
     $messageAccueil = '';
 }
 
-$titrePage = 'Inscription';
+$titrePage = "Inscription";
+$pageActuelle = "Inscription";
+include 'entete.php';
+
 include 'entete.php';
 ?>
   <h1>Rejoindre la compétition</h1>
